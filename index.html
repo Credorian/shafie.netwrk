@@ -9,8 +9,8 @@
   <meta content="" name="keywords">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="img/favicon.png" rel="icon">
+  <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -18,20 +18,31 @@
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="css/main.css?v=mobile-photo-hidden-1" rel="stylesheet">
 
 
 </head>
 
 <body class="index-page">
 
+  <nav class="scroll-rail" aria-label="Page sections">
+    <div class="scroll-rail-track" aria-hidden="true">
+      <div class="scroll-rail-progress"></div>
+    </div>
+    <a class="scroll-rail-item active" href="#hero" data-section="hero" style="--rail-color: #25d0c8"><span>01</span><b>Home</b></a>
+    <a class="scroll-rail-item" href="#about" data-section="about" style="--rail-color: #42a5f5"><span>02</span><b>About</b></a>
+    <a class="scroll-rail-item" href="#skills" data-section="skills" style="--rail-color: #64ddc1"><span>03</span><b>Skills</b></a>
+    <a class="scroll-rail-item" href="#resume" data-section="resume" style="--rail-color: #7aa2ff"><span>04</span><b>Resume</b></a>
+    <a class="scroll-rail-item" href="#portfolio" data-section="portfolio" style="--rail-color: #c084fc"><span>05</span><b>Portfolio</b></a>
+    <a class="scroll-rail-item" href="#contact" data-section="contact" style="--rail-color: #f59e9e"><span>06</span><b>Contact</b></a>
+  </nav>
 
   <main class="main">
 
@@ -49,11 +60,88 @@
         </ul>
       </nav>
 
-      <img src="assets/img/3.png" alt="" data-aos="fade-in" class="">
+      <img src="img/Subject.png" alt="Portrait of Shaafiq J" data-aos="fade-in" class="">
+
+      <div class="hero-orbit" aria-label="Core skills and experience">
+        <div class="orbit-halo" aria-hidden="true"></div>
+        <button class="orbit-node orbit-node-1" type="button" aria-expanded="false">
+          <span class="orbit-node-icon"><i class="bi bi-shield-check"></i></span>
+          <span class="orbit-node-copy">
+            <strong>Cybersecurity</strong>
+            <span>Threat detection, incident response &amp; vulnerability assessment</span>
+          </span>
+        </button>
+        <button class="orbit-node orbit-node-2" type="button" aria-expanded="false">
+          <span class="orbit-node-icon"><i class="bi bi-radar"></i></span>
+          <span class="orbit-node-copy">
+            <strong>SIEM &amp; SOC</strong>
+            <span>Wazuh monitoring, log analysis, alert triage &amp; event correlation</span>
+          </span>
+        </button>
+        <button class="orbit-node orbit-node-3" type="button" aria-expanded="false">
+          <span class="orbit-node-icon"><i class="bi bi-diagram-3"></i></span>
+          <span class="orbit-node-copy">
+            <strong>Networking</strong>
+            <span>TCP/IP, routing, switching, Wireshark &amp; network troubleshooting</span>
+          </span>
+        </button>
+        <button class="orbit-node orbit-node-4" type="button" aria-expanded="false">
+          <span class="orbit-node-icon"><i class="bi bi-briefcase"></i></span>
+          <span class="orbit-node-copy">
+            <strong>UAE Experience</strong>
+            <span>UAE IT operations, infrastructure support &amp; business improvement</span>
+          </span>
+        </button>
+        <button class="orbit-node orbit-node-5" type="button" aria-expanded="false">
+          <span class="orbit-node-icon"><i class="bi bi-terminal"></i></span>
+          <span class="orbit-node-copy">
+            <strong>Automation</strong>
+            <span>Python scripting, task automation, reporting &amp; data workflows</span>
+          </span>
+        </button>
+        <button class="orbit-node orbit-node-6" type="button" aria-expanded="false">
+          <span class="orbit-node-icon"><i class="bi bi-graph-up-arrow"></i></span>
+          <span class="orbit-node-copy">
+            <strong>IT Operations</strong>
+            <span>Systems support, technical leadership &amp; operational continuity</span>
+          </span>
+        </button>
+      </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Shaafiq</h2>
-        <p>I'm <span class="typed" data-typed-items="Aspiring Cybersecurity Practitioner, Tech Consultant">Networking Enthusiast</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <h2>Shaafiq J</h2>
+        <p>I'm <span class="typed" data-typed-items="Network Engineer, SOC Analyst, Cybersecurity Enthusiast, SIEM Analyst">Network Engineer</span></p>
+        <div class="hero-actions">
+          <a class="hero-button" href="#resume">View experience <i class="bi bi-arrow-down-right"></i></a>
+          <a class="hero-link" href="https://www.linkedin.com/in/shaafiq-j-338a6b259/" target="_blank" rel="noopener">Connect on LinkedIn <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+        <div class="network-panel" aria-label="Current professional focus">
+          <div class="network-panel-heading"><span>NETWORK PROFILE</span><span class="panel-live"><span class="status-dot"></span> LIVE</span></div>
+          <div class="network-panel-grid">
+            <div><span>BASE</span><strong>Abu Dhabi, UAE</strong></div>
+            <div><span>FOCUS</span><strong>Network security</strong></div>
+            <div><span>TOOLKIT</span><strong>Wazuh / Wireshark / Nmap</strong></div>
+          </div>
+        </div>
+        <div class="hero-terminal" aria-label="Technical profile terminal">
+          <div class="terminal-bar"><span></span><span></span><span></span><b>shaafiq@netwrk:~</b></div>
+          <div class="terminal-line"><i>$</i> whoami <strong>shaafiq-j</strong></div>
+          <div class="terminal-line"><i>$</i> mission <strong>secure systems. understand signals.</strong></div>
+          <div class="terminal-line"><i>$</i> git status --short <strong>systems ready</strong></div>
+          <div class="terminal-line"><i>$</i> tail -f security.log <strong>watching live events</strong></div>
+          <div class="terminal-line"><i>$</i> wazuh monitor <strong>SIEM alerts under review</strong></div>
+          <div class="terminal-line"><i>$</i> ping gateway <strong>network connection healthy</strong></div>
+          <div class="terminal-line"><i>$</i> review alerts --today <strong>unusual activity checked</strong></div>
+          <div class="terminal-line terminal-muted"><i>$</i> status <strong>monitoring <span class="cursor-block"></span></strong></div>
+        </div>
+        <div class="protocol-strip" aria-label="Networking technologies">
+          <span>OSI</span><span>TCP/IP</span><span>DNS</span><span>SIEM</span><span>LINUX</span><span>PYTHON</span>
+        </div>
+        <div class="signal-metrics" aria-label="Technical profile metrics">
+          <div><strong>01</strong><span>ACTIVE ROLE</span></div>
+          <div><strong>06</strong><span>CORE LAYERS</span></div>
+          <div><strong>03</strong><span>SECURITY TOOLS</span></div>
+        </div>
       </div>
 
     </section><!-- /Hero Section -->
@@ -66,14 +154,10 @@
         <h2>
           
           About</h2>
-        <p>Passionate about networking, IT systems, Cybersecurity, SOC operations, and SIEM technologies. I actively work with SIEM tools such as Wazuh and continuously enhance my skills in log monitoring, threat detection, alert analysis, vulnerability assessment, and security event correlation, preparing myself for real-world Security Operations Center (SOC) environments.
-
-With a solid foundation in network fundamentals including the OSI model, routing and switching concepts, protocols, and network topologies. <br><br>I have hands-on experience using Cisco Packet Tracer and Wireshark for traffic analysis, packet inspection, and network troubleshooting. My goal is to build a career as a Network Engineer and SOC/Cybersecurity Professional, contributing to secure and resilient IT infrastructures.
-
-Alongside security and networking, I bring strong practical experience in Python, Java, and MySQL, enabling me to develop applications, automate security and network tasks, and manage databases efficiently. I also possess research and data analytics skills, which help me analyze patterns, identify anomalies, and make data-driven security decisions.
-Beyond technical expertise, I am a proactive learner, effective communicator, and team-focused leader.<br><br> I enjoy collaborating with cross-functional teams and adapting quickly to evolving technologies and security challenges.
-
-I am actively seeking opportunities in SOC operations, SIEM monitoring, networking, cybersecurity analysis, and infrastructure security, and I look forward to connecting with professionals who share a passion for building safer digital environments.</p>
+        <p>Passionate about networking, IT systems, cybersecurity, SOC operations, and SIEM technologies. I actively work with SIEM tools such as Wazuh and continuously enhance my skills in log monitoring, threat detection, alert analysis, vulnerability assessment, and security event correlation.
+          With a solid foundation in network fundamentals including the OSI model, routing and switching concepts, protocols, and network topologies, I use Cisco Packet Tracer and Wireshark for traffic analysis, packet inspection, and network troubleshooting.
+          Alongside security and networking, I bring practical experience in Python, Java, and MySQL, enabling me to automate technical tasks and manage databases efficiently. I also use research and data analytics skills to identify patterns, investigate anomalies, and make informed security decisions.
+          I am a proactive learner, effective communicator, and team-focused professional who adapts quickly to evolving technologies and security challenges. I am actively seeking opportunities in SOC operations, SIEM monitoring, networking, cybersecurity analysis, and infrastructure security.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -81,34 +165,34 @@ I am actively seeking opportunities in SOC operations, SIEM monitoring, networki
         <div class="row gy-4 justify-content-start">
           
           <div class="col-12 content">
-            <h2>Networking and Cybersecurity Enthusiast &amp; IT Systems and Security Explorer.</h2>
+            <h2>IT Professional in the UAE | Networking &amp; Cybersecurity Enthusiast</h2>
             <p class="fst-italic py-3 text-start">
-              I build and manage my own home lab environment, creating a personal network ecosystem to practice real-world security scenarios.
-Within my setup, I implement SIEM solutions, monitor logs, simulate attacks through red team techniques, and strengthen defenses using blue team strategies.
-This hands-on approach allows me to continuously test, improve, and demonstrate practical cybersecurity skills beyond theory.
+              I am a motivated IT and operations professional currently working in the UAE, with a growing focus on networking, cybersecurity, systems support, and business operations. My work experience has helped me develop strong communication, customer interaction, and operational coordination skills while continuing to build a strong foundation in technology and digital security.
+              <br><br>
+              I continue to expand my expertise through hands-on learning in cybersecurity, SIEM tools, network troubleshooting, and IT infrastructure support. I am passionate about solving technical challenges, improving efficiency, and contributing to reliable and secure business environments.
             </p>
             <div class="row">
               <div class="col-lg-6">
                 <ul>
                   <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>7 Jan 2005</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>shafie.netwrk.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+91 7418838605</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Nagercoil</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>LinkedIn:</strong> <span><a href="https://www.linkedin.com/in/shaafiq-j-338a6b259/" target="_blank" rel="noopener">shaafiq-j-338a6b259</a></span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+971 50 484 8236</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Location:</strong> <span>United Arab Emirates</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
                 <ul>
                   <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>21</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Bachelor</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.Tech in IT</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>shafie.netwrk@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Status:</strong> <span>Currently Working in UAE</span></li>
                 </ul>
               </div>
             </div>
             <p class="py-3 text-start">
-              My academic journey began with a strong foundation in software development, where I focused extensively on building applications within Windows-based environments until my third year of college.
-<br><br>As my interest in networking grew stronger, I intentionally expanded my skill set by mastering Linux, Ubuntu, and macOS, which opened the door to deeper exploration of IT infrastructure and cybersecurity through hands-on experience with tools such as Cisco Packet Tracer, Wireshark, Nmap, Wazuh SIEM, and Splunk, alongside dedicated preparation for CCNA certification.
-Throughout my college years, I actively collaborated with peers and faculty, engaging in technical discussions and knowledge-sharing initiatives that strengthened both my communication skills and my commitment to continuous learning in networking and security.
+              My academic journey began with a strong foundation in software development and IT systems, which later expanded into networking, Linux, cybersecurity, and security operations. Through self-learning and practical projects, I developed hands-on experience with tools such as Cisco Packet Tracer, Wireshark, Nmap, Wazuh, and Splunk, while also strengthening my understanding of network fundamentals, troubleshooting, and digital security.
+              <br><br>
+              Alongside my technical development, I have gained valuable experience in customer support, business operations, and workplace coordination in the UAE. This has helped me become more adaptable, professional, and effective in fast-paced environments. I enjoy collaborating with teams, handling real-world challenges, and continuously improving my technical and professional skills.
             </p>
           </div>
         </div>
@@ -124,8 +208,7 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Skills</h2>
-        <p>A snapshot of my hands-on expertise in networking, cybersecurity, and IT systems, built through continuous practice and real-world lab environments. <br>Proficient in programming, data analytics, software development, and multi-OS management, with a strong foundation in problem-solving and project coordination.
-<br>Experienced in bridging technical knowledge with business and marketing needs, ensuring clear communication with stakeholders and teams.</p>
+        <p>A snapshot of my hands-on expertise in networking, cybersecurity, and IT systems, built through continuous practice and real-world lab environments. I am proficient in programming, data analytics, software development, and multi-OS management, with a strong foundation in problem-solving and project coordination. I am experienced in bridging technical knowledge with business and marketing needs to communicate clearly with stakeholders and teams.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -237,19 +320,38 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
         <div class="row">
 
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Sumary</h3>
+            <h3 class="resume-title">Summary</h3>
 
             <div class="resume-item pb-0">
-              <h4>Shaafiq </h4>
-              <p><em>Detail-oriented IT student specializing in networking and cybersecurity, with hands-on experience in building secure systems and analyzing network environments. Driven by curiosity and continuous learning, I thrive in solving technical challenges and strengthening digital infrastructures.
+              <h4>Shaafiq J</h4>
+              <p><em>IT and operations professional currently working in the UAE, with a growing foundation in networking, cybersecurity, business support, and digital systems. I bring hands-on experience in customer interaction, operational coordination, and technical troubleshooting while continuing to develop my expertise in cybersecurity and IT infrastructure.
 </em></p>
               <ul>
-                <li>Kottar, Nagerocoil, Tamil Nadu, India</li>
-                <li>+91 7418838605</li>
+                <li>United Arab Emirates</li>
+                <li>+971 50 484 8236</li>
                 <li>shafie.netwrk@gmail.com</li>
+                <li><a href="https://www.linkedin.com/in/shaafiq-j-338a6b259/" target="_blank" rel="noopener">LinkedIn Profile</a></li>
               </ul>
             </div><!-- Edn Resume Item -->
 
+            <h3 class="resume-title">Professional Experience</h3>
+            <div class="resume-item">
+              <h4>IT &amp; Software Solutions Specialist</h4>
+              <h5>Al raed group</h5>
+              <p><em>2026 - Present | Abu Dhabi, UAE</em></p>
+              <p>Operating as the standalone IT function for the business, I identify operational needs, pitch practical software and technology solutions, and lead the full lifecycle from planning and structuring to resource gathering and implementation. I manage IT operations to ensure systems, devices, and network infrastructure remain stable and reliable, while resolving day-to-day issues such as device failures, connectivity problems, configuration needs, and event-related technology setup. I also support business continuity through hands-on technical execution, infrastructure monitoring, and practical digital solutions as the primary technical specialist driving IT improvement across the organization.</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>IT Support Executive &amp; Business Improvement</h4>
+              <h5>Jas Ladies Shoppe</h5>
+              <p><em>2023 - 2026 | Tamil Nadu, India</em></p>
+              <p>Improved business operations by supporting daily workflows, customer experience, and store coordination while contributing to service efficiency and operational stability. Worked on business strategies, technical support, camera installations, Wi-Fi setup and monitoring, and network vulnerability monitoring in a high-exposure retail environment to strengthen security and continuity.</p><br>
+            </div>
+          </div>
+
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
             <h3 class="resume-title">Education</h3>
             <div class="resume-item">
               <h4>Bachelor of Technology (B.Tech) in Information Technology</h4>
@@ -258,30 +360,19 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
               <p>Entered college with a basic understanding and left many comforts behind to grow. Learned to handle people, collaborate effectively, and discover my strengths and career direction. Gained practical skills, self-awareness, and knowledge to tackle real-world challenges.</p>
             </div><!-- Edn Resume Item -->
 
-            
-
-          </div>
-          
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
             <div class="resume-item">
-              <br><br><br><h4>HSC</h4>
+              <h4>HSC</h4>
               <h5>2021 - 2022</h5>
               <p><em>ISED MATRICULATION HR. SEC. SCHOOL, NAGERCOIL, India</em></p>
               <p>12th standard education, which strengthened my academic foundation and understanding of core subjects. Developed discipline, time management, and problem-solving skills. Gained early experience in teamwork and collaboration through school activities. Built a strong base that prepared me for higher education and future challenges.</p>
             </div><!-- Edn Resume Item -->
-            <h3 class="resume-title"></h3>
+
             <div class="resume-item">
               <h4>SSLC</h4>
               <h5>2020 - 2021</h5>
               <p><em>Adarsh Vidya Kendra, Nagercoil, India </em></p>
-              <ul>
-                <p>Completed 10th standard, having studied at the school from 1st to 10th grade. The school provided a strong academic foundation and nurtured my curiosity. Developed essential communication and social skills through interactions and activities. Gained discipline, teamwork, and problem-solving abilities that shaped my personality. Built a solid base for further education and personal growth.</p>
-              </ul>
+              <p>Completed 10th standard, having studied at the school from 1st to 10th grade. The school provided a strong academic foundation and nurtured my curiosity. Developed essential communication and social skills through interactions and activities. Gained discipline, teamwork, and problem-solving abilities that shaped my personality. Built a solid base for further education and personal growth.</p>
             </div><!-- Edn Resume Item -->
-
-            
-
           </div>
 
         </div>
@@ -303,7 +394,7 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
         <div class="row gy-4">
           <div class="col-12">
             <div class="section-intro mb-4">
-              <p class="lead">
+              <p class="lead">Selected work spanning cybersecurity, e-commerce, digital operations, mobile applications, attendance systems, and data analytics.</p>
             </div>
           </div>
 
@@ -311,54 +402,98 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
             <div class="project-card p-3 h-100">
               <div class="d-flex align-items-center mb-2">
                 <i class="bi bi-folder-fill project-icon me-2"></i>
-                <h3 class="mb-0">UniTrade – University Marketplace App <small class="text-muted">- 2024</small></h3>
+                <h3 class="mb-0">Home IT Lab <small class="text-muted">- Cybersecurity</small></h3>
               </div>
-              <p>UniTrade is a secure, university-specific mobile marketplace designed for students to safely buy and sell gadgets, IoT devices, and electronics within the campus community. The platform prioritizes verified access and trust-building between users.<br><strong>Technologies:</strong> Flutter, MongoDB, Node.js & Express, Firebase. <br><strong>Key contributions:</strong> university email authentication, product listing system, search & filtering, review/rating trust system, backend APIs for CRUD operations.</p>
-              <p><strong>GitHub:</strong> <a href="https://github.com/yourusername/unitrade" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i>https://github.com/yourusername/unitrade</a></p>
+              <p>Built a hands-on cybersecurity environment that simulates enterprise infrastructure for threat detection, network monitoring, red-team testing, and incident response.</p>
+              <div class="project-details">
+                <p><strong>Technologies:</strong> Linux/Ubuntu, Wazuh, Cisco Packet Tracer, Wireshark, Virtual Machines, Routers &amp; Access Points</p>
+                <p><strong>Key contributions:</strong> SIEM deployment, network attack simulations, defensive monitoring, incident analysis, and complex virtual network topologies.</p>
+              </div>
             </div>
           </div>
 
           <div class="col-md-6">
             <div class="project-card p-3 h-100">
               <div class="d-flex align-items-center mb-2">
-                <i class="bi bi-folder-fill project-icon me-2"></i>
-                <h3 class="mb-0">Kare EV – EV Management & Booking App <small class="text-muted">- 2024</small></h3>
+                <i class="bi bi-cart-fill project-icon me-2"></i>
+                <h3 class="mb-0">ALRAED Shop <small class="text-muted">- UAE E-Commerce</small></h3>
               </div>
-              <p>Kare EV streamlines electric vehicle booking and management for universities and organizations, providing real-time allocation and scheduling of EV rides. <br><strong>Technologies:</strong> Flutter, Firebase. <br><strong>Key contributions:</strong> dynamic EV allocation algorithm, booking interface, real-time tracking, concurrency controls to prevent double-booking.</p>
-              <p><strong>GitHub:</strong> <a href="https://github.com/yourusername/kare-ev" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i>https://github.com/yourusername/kare-ev</a></p>
+              <p>Delivered a UAE-based online sports retail platform with secure commerce, fulfilment, customer communication, payment processing, and centralized business administration.</p>
+              <div class="project-details">
+                <p><strong>Technologies:</strong> React, Node.js, PostgreSQL/Supabase, Firebase Authentication, CSS, Stripe, Hostinger</p>
+                <p><strong>Key capabilities:</strong> responsive storefront, email and WhatsApp integrations, delivery integration, secure payment webhooks, inventory and order management, role-based controls, and BI reporting through a full-featured admin dashboard.</p>
+              </div>
+              <p class="project-link"><strong>Website:</strong> <a href="https://www.alraedshop.com" target="_blank" rel="noopener"><i class="bi bi-globe2 me-1"></i>www.alraedshop.com</a></p>
             </div>
           </div>
 
           <div class="col-md-6">
             <div class="project-card p-3 h-100">
               <div class="d-flex align-items-center mb-2">
-                <i class="bi bi-folder-fill project-icon me-2"></i>
-                <h3 class="mb-0">EmotionGram – Social Media Sentiment Analysis <small class="text-muted">- 2023</small></h3>
+                <i class="bi bi-shield-check project-icon me-2"></i>
+                <h3 class="mb-0">Kids VR &amp; Trampoline Waiver System <small class="text-muted">- Consent Management</small></h3>
               </div>
-              <p>EmotionGram analyzes Instagram captions, hashtags, and comments to surface audience sentiment and engagement insights. <br><strong>Technologies:</strong> Python, BeautifulSoup/Selenium, Pandas, scikit-learn, Plotly. <br><strong>Key contributions:</strong> data collection pipelines, ML-based sentiment classification, analytics dashboards and actionable recommendations.</p>
-              <p><strong>GitHub:</strong> <a href="https://github.com/yourusername/emotiongram" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i>https://github.com/yourusername/emotiongram</a></p>
+              <p>Developed a digital waiver and consent workflow for children participating in VR play and trampoline activities, designed to simplify parent onboarding and improve record management.</p>
+              <div class="project-details">
+                <p><strong>Key capabilities:</strong> parent and guardian consent collection, child details management, digital signatures, timestamped submissions, waiver records, secure storage, search and administrative reporting.</p>
+                <p><strong>Focus:</strong> simple user experience, operational efficiency, data accuracy, privacy-conscious record handling, and staff-friendly administration.</p>
+              </div>
             </div>
           </div>
 
           <div class="col-md-6">
             <div class="project-card p-3 h-100">
               <div class="d-flex align-items-center mb-2">
-                <i class="bi bi-folder-fill project-icon me-2"></i>
-                <h3 class="mb-0">Home IT Lab – Cybersecurity Hands-On Project <small class="text-muted">- 2022</small></h3>
+                <i class="bi bi-qr-code-scan project-icon me-2"></i>
+                <h3 class="mb-0">ScanAttend <small class="text-muted">- Automated Attendance</small></h3>
               </div>
-              <p>Self-built home cybersecurity lab simulating corporate networks for threat detection, network monitoring and incident response. <br><strong>Technologies:</strong> Linux/Ubuntu, Wazuh, Wireshark, Nmap. <br><strong>Key contributions:</strong> SIEM setup, red-team attack simulations, blue-team defenses, complex virtual network topologies.</p>
-              <p><strong>GitHub:</strong> <a href="https://github.com/yourusername/home-it-lab" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i>https://github.com/yourusername/home-it-lab</a></p>
+              <p>Created an automated attendance platform that uses QR codes to streamline classroom and workplace check-ins while maintaining accurate, actionable attendance records.</p>
+              <div class="project-details">
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Google Apps Script, Python</p>
+                <p><strong>Key contributions:</strong> unique session QR generation, reliable multi-device scanning, secure attendance storage, duplicate prevention, and structured reporting.</p>
+              </div>
             </div>
           </div>
 
           <div class="col-md-6">
             <div class="project-card p-3 h-100">
               <div class="d-flex align-items-center mb-2">
-                <i class="bi bi-folder-fill project-icon me-2"></i>
-                <h3 class="mb-0">QR Code Based Attendance System <small class="text-muted">- 2021</small></h3>
+                <i class="bi bi-shop project-icon me-2"></i>
+                <h3 class="mb-0">UniTrade <small class="text-muted">- University Marketplace</small></h3>
               </div>
-              <p>An automated attendance system using QR codes to simplify classroom or workplace attendance management. <br><strong>Technologies:</strong> Python, Flutter, QR libraries. <br><strong>Key contributions:</strong> unique session QR generation, robust scanning across environments, secure storage and reporting.</p>
-              <p><strong>GitHub:</strong> <a href="https://github.com/yourusername/qr-attendance" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i>https://github.com/yourusername/qr-attendance</a></p>
+              <p>Designed a secure, university-specific marketplace for students to buy and sell gadgets, IoT devices, and electronics within a trusted campus community.</p>
+              <div class="project-details">
+                <p><strong>Technologies:</strong> Flutter, MongoDB, Node.js, Express, Firebase</p>
+                <p><strong>Key contributions:</strong> verified university access, product listings, search and filtering, reviews and ratings, messaging workflows, and CRUD backend APIs.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="project-card p-3 h-100">
+              <div class="d-flex align-items-center mb-2">
+                <i class="bi bi-lightning-charge-fill project-icon me-2"></i>
+                <h3 class="mb-0">Kare EV <small class="text-muted">- EV Booking &amp; Management</small></h3>
+              </div>
+              <p>Developed an electric vehicle booking and management solution for universities and organizations, with real-time allocation and scheduling for efficient shared mobility.</p>
+              <div class="project-details">
+                <p><strong>Technologies:</strong> Flutter, Firebase</p>
+                <p><strong>Key contributions:</strong> dynamic vehicle allocation, booking workflows, real-time status, ride tracking, scheduling controls, and concurrency safeguards against double-booking.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="project-card p-3 h-100">
+              <div class="d-flex align-items-center mb-2">
+                <i class="bi bi-graph-up-arrow project-icon me-2"></i>
+                <h3 class="mb-0">EmotionGram <small class="text-muted">- Social Sentiment Analytics</small></h3>
+              </div>
+              <p>Built a social media sentiment analysis solution that transforms Instagram captions, hashtags, and comments into clear audience and engagement insights.</p>
+              <div class="project-details">
+                <p><strong>Technologies:</strong> Python, BeautifulSoup, Selenium, Pandas, scikit-learn, Plotly</p>
+                <p><strong>Key contributions:</strong> data collection pipelines, sentiment classification, trend analysis, visualization dashboards, and actionable recommendations.</p>
+              </div>
             </div>
           </div>
 
@@ -368,7 +503,12 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
 
     </section><!-- /Portfolio Section -->
 
-
+    <!-- Contact Section -->
+    <section id="contact" class="contact section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Open to networking, cybersecurity, SOC operations, infrastructure support, and technical collaboration opportunities.</p>
+      </div>
         <div class="container" data-aos="fade-up" data-aos-delay="100">
 
           <div class="row gy-4 align-items-start">
@@ -379,7 +519,7 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
                   <i class="bi bi-geo-alt flex-shrink-0"></i>
                   <div>
                     <h3>Address</h3>
-                    <p class="mb-0">Golden Avenue, Kottar, Nagercoil, Tamil Nadu, India</p><br>
+                    <p class="mb-0">Al Falah St., Abu Dhabi, UAE</p><br>
                   </div>
                 </div><!-- End Info Item -->
 
@@ -387,7 +527,7 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
                   <i class="bi bi-telephone flex-shrink-0"></i>
                   <div>
                     <h3>Contact</h3>
-                    <p class="mb-0">+91 7418838605</p><br>
+                    <p class="mb-0">+971 50 484 8236</p><br>
                   </div>
                 </div><!-- End Info Item -->
 
@@ -399,17 +539,25 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
                   </div>
                 </div><!-- End Info Item -->
 
+                <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="450">
+                  <i class="bi bi-linkedin flex-shrink-0"></i>
+                  <div>
+                    <h3>LinkedIn</h3>
+                    <p class="mb-0"><a href="https://www.linkedin.com/in/shaafiq-j-338a6b259/" target="_blank" rel="noopener">linkedin.com/in/shaafiq-j-338a6b259</a></p>
+                  </div>
+                </div><!-- End Info Item -->
+
               </div>
             </div>
 
             <div class="col-lg-6">
               <div class="map-wrap">
-                <iframe 
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d246.83918824480327!2d77.44212345594431!3d8.159660664293225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04f19746219df7%3A0xace72e45f6e52178!2sJas%20foods!5e0!3m2!1sen!2sin!4v1772274912311!5m2!1sen!2sin" 
-      frameborder="0" 
-      style="border:0; width: 100%; height: 300px;" 
-      allowfullscreen="" 
-      loading="lazy" 
+                <iframe
+      src="https://www.google.com/maps?q=24.479983,54.370145&amp;output=embed"
+      frameborder="0"
+      style="border:0; width: 100%; height: 300px;"
+      allowfullscreen=""
+      loading="lazy"
       referrerpolicy="no-referrer-when-downgrade">
     </iframe>
               </div>
@@ -436,19 +584,19 @@ Throughout my college years, I actively collaborated with peers and faculty, eng
   <div id="preloader"></div>
 
   <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="php-email-form/validate.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="typed.js/typed.umd.js"></script>
+  <script src="purecounter/purecounter_vanilla.js"></script>
+  <script src="waypoints/noframework.waypoints.js"></script>
+  <script src="glightbox/js/glightbox.min.js"></script>
+  <script src="imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <script src="js/main.js?v=scroll-colors-5"></script>
 
 </body>
 
